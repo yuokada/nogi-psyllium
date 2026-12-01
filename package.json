@@ -20,7 +20,7 @@
 		"swr": "^2.5.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.3",
+		"@biomejs/biome": "2.6.8",
 		"@testing-library/react": "^16.3.3",
 		"@types/node": "^26.6.5",
 		"@types/react": "^19.3.0",
