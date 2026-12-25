@@ -348,7 +348,7 @@
   color1_name: 紫
   color2_name: 赤
   icon: /icons/sample.png
-  active: true
+  active: false
   call: りりあ
   profile_url: https://www.nogizaka46.com/s/n46/artist/36749
 - id: iwamoto_renka
